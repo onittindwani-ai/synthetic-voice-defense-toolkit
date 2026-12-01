@@ -1,0 +1,7 @@
+.env
+*.key
+__pycache__/
+*.pyc
+.DS_Store
+my-request*.json
+my-log*.csv

@@ -1,0 +1,16 @@
+{
+  "_note": "Made up: a video call from the boss on a new number asks for a large unusual payment today. Voice is the only proof.",
+  "_expected_level": "STOP",
+  "new_payee": false,
+  "changed_details": false,
+  "urgency": true,
+  "secrecy": false,
+  "unknown_number": true,
+  "voice_or_video_only": true,
+  "third_party_payee": false,
+  "lookalike_email": false,
+  "unusual_for_you": true,
+  "foreign_account": true,
+  "callback_done": false,
+  "second_person_checked": false
+}

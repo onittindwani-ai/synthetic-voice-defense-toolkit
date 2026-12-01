@@ -1,0 +1,4 @@
+date_time,who_asked,how_arrived,payee,amount_usd,bank_details_changed,marked_confidential_or_urgent,second_person,callback_number_and_source,callback_result,decision,notes
+2026-12-01 09:10,Vendor billing contact,email,Example Packaging Supply,4200,no,no,Dana (bookkeeper),number on last year's contract,confirmed invoice,paid,routine invoice
+2026-12-01 14:35,Person claiming to be the CEO,phone call and e-signature email,Unknown law firm,2400000,yes,yes confidential,Sam (finance lead),CEO mobile from staff directory,CEO says never asked,declined,reported to bank and IT. Made up example
+2026-12-02 11:00,Landlord,email,Example Property Group,8900,yes,no,Dana (bookkeeper),number on lease,landlord did not send it,declined,fake bank change. Made up example

@@ -1,0 +1,16 @@
+{
+  "_note": "Made up: an unknown supplier needs a first payment today and called from a new number.",
+  "_expected_level": "HIGH",
+  "new_payee": true,
+  "changed_details": false,
+  "urgency": true,
+  "secrecy": false,
+  "unknown_number": true,
+  "voice_or_video_only": false,
+  "third_party_payee": false,
+  "lookalike_email": false,
+  "unusual_for_you": false,
+  "foreign_account": false,
+  "callback_done": false,
+  "second_person_checked": false
+}

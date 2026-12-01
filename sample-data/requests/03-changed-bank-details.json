@@ -1,0 +1,16 @@
+{
+  "_note": "Made up: a landlord email says the rent account has changed. No callback yet.",
+  "_expected_level": "HIGH",
+  "new_payee": false,
+  "changed_details": true,
+  "urgency": false,
+  "secrecy": false,
+  "unknown_number": false,
+  "voice_or_video_only": false,
+  "third_party_payee": false,
+  "lookalike_email": false,
+  "unusual_for_you": false,
+  "foreign_account": false,
+  "callback_done": false,
+  "second_person_checked": false
+}
